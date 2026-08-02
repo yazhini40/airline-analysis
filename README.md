@@ -34,10 +34,10 @@ cancellation rates, and seasonal trends across airlines and airports.
 
 ### Self-Joins
 11. Airline-vs-airline comparison of average delay on the same shared route
-12. Seasonal comparison — an airport's average delay in January vs. July
+12. Seasonal comparison an airport's average delay in January vs. July
 
 ## Key Insights
-- Spirit Airlines (NK) ranked in the bottom 3 for arrival delay in 11 of 12 months — a consistent, not occasional, underperformer
+- Spirit Airlines (NK) ranked in the bottom 3 for arrival delay in 11 of 12 months, a consistent, not occasional, underperformer
 - ORD (Chicago O'Hare) and DFW (Dallas-Fort Worth) accounted for the highest cancellation counts, consistent with their role as major connecting hubs exposed to cascading disruptions
 - Smaller regional airports (e.g., HOB, FAY, DRO) showed more persistent delay issues than large hubs, which tend to fluctuate month to month instead
 - Some airports show sharp seasonal swings — e.g., Lawton, OK (LAW) went from early departures in January to a 186-minute average delay in July
